@@ -6,6 +6,13 @@ All notable changes to `tilttek/random-character` will be documented in this fil
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-01
+
+### Security
+
+- Requires `tilttek/generator` 0.2.4-alpha, which requires `twig/twig` 3.31.1 or later, whose sandbox checks the policy
+  in more places; earlier versions are no longer accepted.
+
 ## 0.1.0-alpha - 2026-11-27
 
 ### Added
