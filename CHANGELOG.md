@@ -6,6 +6,19 @@ All notable changes to `tilttek/random-character` will be documented in this fil
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.0-alpha - 2026-12-08
+
+### Security
+
+- Requires `tilttek/rpg-systems` 0.1.1-alpha, which no longer accepts the versions of `phil/url` before its security
+  fix; earlier versions are no longer accepted.
+
+### Added
+
+- `CharacterSheet\SheetFiller`, an optional integration with `tilttek/character-sheet`, now suggested and required in
+  development: a new sheet of the character's system created with its attribute values, the defaults given for the
+  attributes the creation rules do not fill, and the name given or the text of its name field.
+
 ## 0.1.1-alpha - 2026-12-01
 
 ### Security

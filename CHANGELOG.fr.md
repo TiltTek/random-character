@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=e16f9dc69572d6d640c90f26d431f3786c4357e1952d3f592467e3321bba6434 -->
+<!-- phil-dev source-sha256=eb7c7c6c9114b8a9f31abf5ba19d6701a132e7a1c167e0303280b7f84250c1aa -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -9,7 +9,21 @@ Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://k
 
 ## Non publié
 
-La prochaine version est la 0.1.1-alpha.
+La prochaine version est la 0.2.0-alpha.
+
+### Sécurité
+
+- Exige `tilttek/rpg-systems` 0.1.1-alpha, qui n'accepte plus les versions de `phil/url` antérieures à son correctif de
+  sécurité ; les versions antérieures ne sont plus acceptées.
+
+### Ajouté
+
+- `CharacterSheet\SheetFiller`, une intégration facultative avec `tilttek/character-sheet`, désormais suggéré et requis
+  en développement : une nouvelle fiche du système du personnage créée avec ses valeurs d'attributs, les valeurs par
+  défaut données pour les attributs que les règles de création ne remplissent pas, et le nom donné ou le texte de son
+  champ de nom.
+
+## 0.1.1-alpha - 2026-12-01
 
 ### Sécurité
 
