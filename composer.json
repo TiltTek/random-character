@@ -25,7 +25,7 @@
         "ext-mbstring": "*",
         "symfony/yaml": "^8.2",
         "tilttek/dice": "^0.3@dev",
-        "tilttek/generator": "^0.2.4@dev",
+        "tilttek/generator": "^0.2.6@dev",
         "tilttek/rpg-systems": "^0.1.1@dev"
     },
     "require-dev": {
@@ -49,7 +49,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }
